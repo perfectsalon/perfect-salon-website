@@ -1,30 +1,18 @@
 # Perfect Salon
 
-React + Vite + TypeScript + Tailwind CSS
-
-## Desks
-
-### Executive Desk (homepage — no login)
-- Cutter profiles
-- Daily income + expense per cutter
-- Shop expense daily
-
-### Management Desk (secure login)
-- Add / edit cutters
-- Total income per cutter (daily)
-- Total expense per cutter (daily)
-- Shop expense summary
-- Cosmetics / item stock
-- Shop rent + total monthly expense
+Gents salon landing page — React, Vite, TypeScript, Tailwind CSS.
 
 ## Run
 
 ```bash
-yarn
-yarn dev
+npm install
+npm run dev
 ```
 
-## Management login
+Open [http://localhost:5173](http://localhost:5173).
 
-- Username: `admin`
-- Password: `admin123`
+To create a production build:
+
+```bash
+npm run build
+```
